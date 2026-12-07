@@ -1,0 +1,2192 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#132240">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Tra Điểm • Học Viện Thần Học Têrêsa Avila</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #F2F5FA;
+  --surface: #FFFFFF;
+  --surface-2: #EEF2F8;
+  --text: #0F172A;
+  --text-2: #475569;
+  --text-3: #64748B;
+  --border: rgba(15, 23, 42, 0.1);
+  --navy: #132240;
+  --navy-2: #1E3A6D;
+  --gold: #C89B3C;
+  --gold-soft: rgba(200, 155, 60, 0.14);
+  --primary: #1D4ED8;
+  --primary-soft: rgba(29, 78, 216, 0.1);
+  --success: #059669;
+  --success-soft: rgba(5, 150, 105, 0.12);
+  --warning: #D97706;
+  --warning-soft: rgba(217, 119, 6, 0.12);
+  --danger: #DC2626;
+  --danger-soft: rgba(220, 38, 38, 0.12);
+  --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.1);
+  --shadow-lg: 0 18px 44px rgba(15, 23, 42, 0.2);
+  --radius: 18px;
+  --nav-h: 66px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-t: env(safe-area-inset-top, 0px);
+}
+
+[data-theme="dark"] {
+  --bg: #0B1120;
+  --surface: #141E33;
+  --surface-2: #1C2942;
+  --text: #F1F5F9;
+  --text-2: #CBD5E1;
+  --text-3: #94A3B8;
+  --border: rgba(255, 255, 255, 0.1);
+  --navy: #0F172A;
+  --navy-2: #1E293B;
+  --gold: #E5BC60;
+  --gold-soft: rgba(229, 188, 96, 0.16);
+  --primary: #60A5FA;
+  --primary-soft: rgba(96, 165, 250, 0.15);
+  --success: #34D399;
+  --success-soft: rgba(52, 211, 153, 0.14);
+  --warning: #FBBF24;
+  --warning-soft: rgba(251, 191, 36, 0.14);
+  --danger: #F87171;
+  --danger-soft: rgba(248, 113, 113, 0.15);
+  --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 18px 46px rgba(0, 0, 0, 0.6);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 540px;
+  margin: 0 auto;
+  min-height: 100vh;
+  padding-bottom: calc(var(--nav-h) + var(--safe-b) + 20px);
+  position: relative;
+}
+
+/* HERO HEADER */
+.hero {
+  background: linear-gradient(145deg, var(--navy) 0%, var(--navy-2) 100%);
+  color: #FFFFFF;
+  padding: calc(16px + var(--safe-t)) 16px 42px;
+  border-bottom-left-radius: 28px;
+  border-bottom-right-radius: 28px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -35px;
+  right: -25px;
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(229, 188, 96, 0.22) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  position: relative;
+  z-index: 1;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.crest {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(229, 188, 96, 0.28), rgba(229, 188, 96, 0.08));
+  border: 1px solid rgba(229, 188, 96, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.brand-text h1 {
+  font-size: 15.5px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brand-text p {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.year-pill {
+  background: rgba(229, 188, 96, 0.22);
+  color: #FDE68A;
+  padding: 1px 7px;
+  border-radius: 99px;
+  font-size: 10.5px;
+  font-weight: 600;
+}
+
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.1);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.icon-btn:active {
+  transform: scale(0.92);
+}
+
+/* APP LOOKUP FORM CARD (FLOATING OVER HERO) */
+.lookup-card {
+  margin: -26px 14px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 16px;
+  box-shadow: var(--shadow-md);
+  position: relative;
+  z-index: 10;
+}
+
+.lookup-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lookup-title span.sub-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--gold);
+  background: var(--gold-soft);
+  padding: 3px 9px;
+  border-radius: 99px;
+}
+
+.field {
+  margin-bottom: 11px;
+  position: relative;
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.field label {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--text-2);
+  margin-bottom: 5px;
+  letter-spacing: 0.1px;
+}
+
+.input-box, .select-box {
+  width: 100%;
+  height: 46px;
+  border-radius: 13px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 600;
+  outline: none;
+  transition: border-color 0.18s, box-shadow 0.18s, background 0.18s;
+}
+
+.input-box {
+  padding: 0 38px 0 38px;
+}
+
+.input-box:focus, .select-box:focus {
+  border-color: var(--gold);
+  background: var(--surface);
+  box-shadow: 0 0 0 3px var(--gold-soft);
+}
+
+.select-box {
+  padding: 0 34px 0 13px;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 11px center;
+}
+
+.input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 12px;
+  color: var(--text-3);
+  pointer-events: none;
+  display: flex;
+}
+
+.input-clear {
+  position: absolute;
+  right: 9px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: none;
+  background: var(--surface);
+  color: var(--text-2);
+  font-size: 16px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.input-clear.show {
+  display: flex;
+}
+
+/* AUTOCOMPLETE DROPDOWN */
+.ac-list {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow-lg);
+  max-height: 220px;
+  overflow-y: auto;
+  z-index: 60;
+  display: none;
+}
+
+.ac-list.open {
+  display: block;
+}
+
+.ac-item {
+  padding: 10px 13px;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ac-item:last-child {
+  border-bottom: none;
+}
+
+.ac-item:active {
+  background: var(--surface-2);
+}
+
+.ac-name {
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+.ac-meta {
+  font-size: 11px;
+  color: var(--text-3);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.form-actions {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+/* BUTTONS */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 46px;
+  padding: 0 16px;
+  border-radius: 13px;
+  border: none;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.14s, opacity 0.14s;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--navy), var(--navy-2));
+  color: #FFFFFF;
+  box-shadow: 0 6px 16px rgba(19, 34, 64, 0.24);
+}
+
+[data-theme="dark"] .btn-primary {
+  background: linear-gradient(135deg, #D9AD4B, #E8C56E);
+  color: #0F172A;
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #C89B3C, #E0B24F);
+  color: #132240;
+}
+
+.btn-outline {
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn-danger {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.btn-sm {
+  height: 40px;
+  font-size: 13px;
+  padding: 0 13px;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+/* RESULT AREA */
+.result-wrap {
+  padding: 0 14px;
+}
+
+.notice-banner {
+  margin: 0 14px 12px;
+  padding: 10px 13px;
+  border-radius: 14px;
+  background: var(--gold-soft);
+  border: 1px solid rgba(200, 155, 60, 0.35);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+  color: var(--text);
+}
+
+.notice-banner button {
+  margin-left: auto;
+  flex-shrink: 0;
+  border: none;
+  background: var(--navy);
+  color: #FFF;
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+[data-theme="dark"] .notice-banner button {
+  background: var(--gold);
+  color: #0F172A;
+}
+
+/* FEATURED SINGLE RESULT REPORT CARD */
+.report-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  animation: slideUp 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.report-header {
+  background: linear-gradient(135deg, var(--navy), var(--navy-2));
+  color: #FFFFFF;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.report-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(229, 188, 96, 0.45);
+  color: #FDE68A;
+  font-size: 17px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.report-body {
+  padding: 16px;
+}
+
+.big-score-box {
+  background: var(--surface-2);
+  border-radius: 16px;
+  padding: 16px;
+  text-align: center;
+  margin-bottom: 13px;
+  border: 1px solid var(--border);
+}
+
+.big-score-sub {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-2);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.big-score-num {
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 6px 0 4px;
+}
+
+.big-score-num span {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-3);
+}
+
+.big-score-meta {
+  font-size: 12.5px;
+  color: var(--text-2);
+  font-weight: 600;
+}
+
+.sub-result-item {
+  background: var(--surface-2);
+  border-radius: 14px;
+  padding: 12px 13px;
+  margin-bottom: 9px;
+}
+
+.sub-result-item:last-child {
+  margin-bottom: 0;
+}
+
+.sub-result-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* MULTI-MATCH LIST CARDS */
+.res-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--text-2);
+  margin: 2px 2px 10px;
+}
+
+.st-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 13px 14px;
+  margin-bottom: 9px;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: transform 0.14s ease;
+}
+
+.st-card:active {
+  transform: scale(0.985);
+}
+
+.st-top {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  font-size: 14px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.st-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.st-name {
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.st-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.badge-nam {
+  background: var(--surface-2);
+  color: var(--text-2);
+}
+
+.badge-stt {
+  font-size: 11px;
+  color: var(--text-3);
+  font-weight: 600;
+}
+
+.gpa-pill {
+  flex-shrink: 0;
+  min-width: 58px;
+  padding: 6px 8px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 1.1;
+}
+
+.gpa-pill small {
+  display: block;
+  font-size: 9.5px;
+  font-weight: 600;
+  opacity: 0.85;
+  margin-top: 2px;
+}
+
+.st-scores {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border);
+}
+
+.sub-mini {
+  background: var(--surface-2);
+  border-radius: 10px;
+  padding: 7px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.sub-mini-name {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sub-mini-val {
+  font-size: 13px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+/* SCORE COLORS */
+.sc-none { background: var(--surface-2); color: var(--text-3); }
+.sc-exc { background: rgba(5, 150, 105, 0.14); color: var(--success); }
+.sc-good { background: rgba(29, 78, 216, 0.12); color: var(--primary); }
+.sc-avg { background: var(--warning-soft); color: var(--warning); }
+.sc-low { background: var(--danger-soft); color: var(--danger); }
+
+.txt-none { color: var(--text-3); }
+.txt-exc { color: var(--success); }
+.txt-good { color: var(--primary); }
+.txt-avg { color: var(--warning); }
+.txt-low { color: var(--danger); }
+
+/* VIEWS */
+.view {
+  display: none;
+  animation: fadeIn 0.18s ease;
+}
+
+.view.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.sec-pad {
+  padding: 14px;
+}
+
+.seg-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  background: var(--surface);
+  padding: 5px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.seg-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-2);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 9px 6px;
+  border-radius: 10px;
+  cursor: pointer;
+  line-height: 1.25;
+}
+
+.seg-btn.active {
+  background: var(--navy);
+  color: #FFF;
+}
+
+[data-theme="dark"] .seg-btn.active {
+  background: var(--gold);
+  color: #0F172A;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 15px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 12px;
+}
+
+.card-title {
+  font-size: 14.5px;
+  font-weight: 800;
+  margin-bottom: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sub-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.stat-mini {
+  background: var(--surface-2);
+  border-radius: 11px;
+  padding: 8px 6px;
+  text-align: center;
+}
+
+.stat-mini b {
+  display: block;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.stat-mini span {
+  font-size: 10.5px;
+  color: var(--text-3);
+  font-weight: 600;
+}
+
+.sheet-table {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.sheet-row {
+  display: grid;
+  grid-template-columns: 34px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 13px;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.sheet-row:last-child {
+  border-bottom: none;
+}
+
+.sheet-row:active {
+  background: var(--surface-2);
+}
+
+.sheet-stt {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-3);
+  text-align: center;
+}
+
+.sheet-name {
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+.sheet-sub {
+  font-size: 11px;
+  color: var(--text-3);
+  margin-top: 2px;
+}
+
+.sheet-score {
+  min-width: 52px;
+  text-align: center;
+  padding: 5px 9px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.prog-track {
+  height: 9px;
+  background: var(--surface-2);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.prog-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold), #F59E0B);
+  border-radius: 99px;
+  transition: width 0.35s ease;
+}
+
+.bar-row {
+  margin-bottom: 10px;
+}
+
+.bar-row:last-child {
+  margin-bottom: 0;
+}
+
+.bar-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12.5px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.dong-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.dong-card {
+  background: var(--surface-2);
+  border-radius: 12px;
+  padding: 11px;
+}
+
+.edit-row {
+  display: grid;
+  grid-template-columns: 32px 1fr 78px;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.edit-row:last-child {
+  border-bottom: none;
+}
+
+.score-inp {
+  width: 100%;
+  height: 38px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  text-align: center;
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 700;
+  outline: none;
+}
+
+.score-inp:focus {
+  border-color: var(--gold);
+  background: var(--surface);
+  box-shadow: 0 0 0 3px var(--gold-soft);
+}
+
+.upload-zone {
+  border: 2px dashed rgba(200, 155, 60, 0.55);
+  background: var(--gold-soft);
+  border-radius: 15px;
+  padding: 18px 14px;
+  text-align: center;
+  cursor: pointer;
+  display: block;
+}
+
+.upload-zone p {
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+.upload-zone small {
+  font-size: 11.5px;
+  color: var(--text-2);
+  display: block;
+  margin-top: 3px;
+}
+
+.empty-box {
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: 18px;
+  padding: 30px 18px;
+  text-align: center;
+  color: var(--text-3);
+}
+
+/* BOTTOM NAV */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 540px;
+  height: calc(var(--nav-h) + var(--safe-b));
+  padding-bottom: var(--safe-b);
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  z-index: 40;
+}
+
+[data-theme="dark"] .bottom-nav {
+  background: rgba(20, 30, 51, 0.94);
+}
+
+.nav-item {
+  border: none;
+  background: transparent;
+  color: var(--text-3);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+  position: relative;
+}
+
+.nav-item.active {
+  color: var(--navy);
+  font-weight: 800;
+}
+
+[data-theme="dark"] .nav-item.active {
+  color: var(--gold);
+}
+
+.nav-item.active::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: 32px;
+  height: 3px;
+  border-radius: 0 0 4px 4px;
+  background: var(--gold);
+}
+
+/* BOTTOM SHEET */
+.sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 16, 30, 0.55);
+  backdrop-filter: blur(4px);
+  z-index: 80;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.sheet-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.bottom-sheet {
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  transform: translate(-50%, 105%);
+  width: 100%;
+  max-width: 540px;
+  max-height: 88vh;
+  overflow-y: auto;
+  background: var(--surface);
+  border-top-left-radius: 26px;
+  border-top-right-radius: 26px;
+  padding: 10px 18px calc(22px + var(--safe-b));
+  z-index: 90;
+  box-shadow: var(--shadow-lg);
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.bottom-sheet.open {
+  transform: translate(-50%, 0);
+}
+
+.sheet-handle {
+  width: 42px;
+  height: 5px;
+  border-radius: 99px;
+  background: var(--border);
+  margin: 2px auto 14px;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--nav-h) + var(--safe-b) + 14px);
+  transform: translate(-50%, 20px);
+  background: var(--navy);
+  color: #FFF;
+  padding: 10px 16px;
+  border-radius: 99px;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 120;
+  transition: all 0.22s ease;
+  white-space: nowrap;
+  max-width: 92vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.hidden { display: none !important; }
+</style>
+</head>
+<body>
+<div class="app">
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <div class="hero-top">
+      <div class="brand">
+        <div class="crest" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FDE68A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20M7 7h10"/>
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" opacity="0.6"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Học Viện Thần Học Têrêsa Avila</h1>
+          <p><span>Liên Dòng Nữ - TGP Huế</span> <span class="year-pill">2026-2027</span></p>
+        </div>
+      </div>
+      <button class="icon-btn" id="themeToggle" title="Đổi giao diện Sáng / Tối" aria-label="Đổi giao diện">
+        <svg id="themeIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- VIEW 1: APP TRA ĐIỂM (FORM NHẬP TÊN + DROPDOWN DÒNG, NĂM, MÔN) -->
+  <section class="view active" id="view-lookup">
+    <form class="lookup-card" id="lookupForm" onsubmit="event.preventDefault(); performLookup(true);">
+      <div class="lookup-title">
+        <span>🎓 Tra Cứu Điểm Học Viên</span>
+        <span class="sub-tag" id="progressTag">47 HV</span>
+      </div>
+
+      <!-- 1. TÊN HỌC VIÊN (TYPE + GỢI Ý TỰ ĐỘNG) -->
+      <div class="field">
+        <label for="fName">Tên Thánh - Họ và Tên</label>
+        <div class="input-wrap">
+          <span class="input-icon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </span>
+          <input type="text" id="fName" class="input-box" placeholder="Nhập tên học viên (không cần dấu)..." autocomplete="off">
+          <button type="button" class="input-clear" id="fNameClear" aria-label="Xóa tên">×</button>
+        </div>
+        <div class="ac-list" id="acList"></div>
+      </div>
+
+      <!-- 2 & 3. HỘI DÒNG + NĂM HỌC (DROPDOWN) -->
+      <div class="field-grid">
+        <div class="field">
+          <label for="fDong">Hội Dòng</label>
+          <select id="fDong" class="select-box">
+            <option value="ALL">Tất cả Hội Dòng</option>
+            <option value="CĐMVN">CĐMVN</option>
+            <option value="MTGH">MTGH</option>
+            <option value="CĐMĐV">CĐMĐV</option>
+            <option value="TSBAV">TSBAV</option>
+            <option value="NTTSTG">NTTSTG (Nữ Tỳ TSTG)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fNam">Năm học</label>
+          <select id="fNam" class="select-box">
+            <option value="ALL">Tất cả các năm</option>
+            <option value="I">Năm I</option>
+            <option value="II">Năm II</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- 4. MÔN HỌC (DROPDOWN) -->
+      <div class="field" style="margin-bottom:0;">
+        <label for="fMon">Môn học</label>
+        <select id="fMon" class="select-box">
+          <option value="ALL">Tất cả các môn</option>
+          <option value="tp">Thư Phaolô (Lm. G.B. Nguyễn Văn Hào)</option>
+          <option value="btcb">Bí Tích Chuyên Biệt (Lm. Phêrô Lưu Văn Tâm)</option>
+          <option value="btdc">Bí Tích Đại Cương (Lm. Phêrô Lưu Văn Tâm)</option>
+        </select>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">🔍 Tra điểm ngay</button>
+        <button type="button" class="btn btn-outline" onclick="resetLookupForm()" title="Đặt lại">↺</button>
+      </div>
+    </form>
+
+    <div id="emptyScoreNotice" class="notice-banner hidden">
+      <span>📋</span>
+      <div><b>File Word gốc hiện chưa nhập số điểm.</b> Bạn có thể nhập nhanh hoặc nạp file <code>.docx</code> đã chấm.</div>
+      <button onclick="switchTab('admin')">Nhập điểm</button>
+    </div>
+
+    <div class="result-wrap" id="lookupResult"></div>
+  </section>
+
+  <!-- VIEW 2: BẢNG ĐIỂM THEO MÔN -->
+  <section class="view" id="view-subjects">
+    <div class="sec-pad" style="margin-top:-20px;position:relative;z-index:10;">
+      <div class="seg-tabs" id="subjectTabs"></div>
+      <div id="subjectContent" style="margin-top:12px;"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 3: THỐNG KÊ -->
+  <section class="view" id="view-stats">
+    <div class="sec-pad" id="statsContent" style="margin-top:-20px;position:relative;z-index:10;"></div>
+  </section>
+
+  <!-- VIEW 4: NHẬP / CẬP NHẬT ĐIỂM -->
+  <section class="view" id="view-admin">
+    <div class="sec-pad" style="margin-top:-20px;position:relative;z-index:10;">
+      <div class="card">
+        <div class="card-title"><span>📥 Nạp điểm tự động từ file Word</span></div>
+        <label class="upload-zone" for="docxFileInput">
+          <div style="font-size:26px;">📄</div>
+          <p>Chạm để chọn file Word (.docx)</p>
+          <small>Chọn 1 hoặc cả 3 file bảng điểm đã có số điểm — tự động nhận diện môn & khớp tên học viên</small>
+        </label>
+        <input type="file" id="docxFileInput" accept=".docx" multiple class="hidden">
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>📤 Xuất file gửi học viên & Sao lưu</span></div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <button class="btn btn-gold btn-sm btn-full" onclick="exportStandaloneHtml(true)">
+            📲 Xuất file HTML gửi học viên (chỉ xem)
+          </button>
+          <button class="btn btn-primary btn-sm btn-full" onclick="exportStandaloneHtml(false)">
+            💾 Xuất file HTML quản lý (kèm nhập điểm)
+          </button>
+          <div class="btn-grid">
+            <button class="btn btn-outline btn-sm" onclick="exportCSV()">📊 Xuất CSV / Excel</button>
+            <button class="btn btn-outline btn-sm" onclick="exportJSON()">🗂️ Sao lưu JSON</button>
+          </div>
+          <div class="btn-grid">
+            <label class="btn btn-outline btn-sm" for="jsonImportInput" style="cursor:pointer;">📂 Khôi phục JSON</label>
+            <button class="btn btn-danger btn-sm" onclick="resetAllScores()">🗑️ Xóa điểm tạm</button>
+          </div>
+          <input type="file" id="jsonImportInput" accept=".json" class="hidden">
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>✏️ Nhập điểm nhanh trên điện thoại</span>
+          <span style="font-size:11px;color:var(--success);font-weight:600;">Tự động lưu</span>
+        </div>
+        <div class="seg-tabs" id="adminSubTabs" style="margin-bottom:10px;"></div>
+        <input type="search" id="adminSearch" class="input-box" style="height:40px;padding:0 14px;font-size:13.5px;margin-bottom:10px;" placeholder="Lọc nhanh tên học viên để nhập điểm...">
+        <div class="sheet-table" id="adminEditTable"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- BOTTOM NAVIGATION -->
+<nav class="bottom-nav" id="bottomNav">
+  <button class="nav-item active" data-tab="lookup" onclick="switchTab('lookup')">
+    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+    <span>Tra điểm</span>
+  </button>
+  <button class="nav-item" data-tab="subjects" onclick="switchTab('subjects')">
+    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+    <span>Bảng điểm</span>
+  </button>
+  <button class="nav-item" data-tab="stats" onclick="switchTab('stats')">
+    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+    <span>Thống kê</span>
+  </button>
+  <button class="nav-item" data-tab="admin" id="navAdmin" onclick="switchTab('admin')">
+    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+    <span>Nhập điểm</span>
+  </button>
+</nav>
+
+<!-- STUDENT DETAIL BOTTOM SHEET -->
+<div class="sheet-backdrop" id="sheetBackdrop" onclick="closeSheet()"></div>
+<div class="bottom-sheet" id="studentSheet" role="dialog" aria-modal="true">
+  <div class="sheet-handle"></div>
+  <div id="sheetBody"></div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script id="embedded-data" type="application/json">{"institute":"Học Viện Thần Học Têrêsa Avila","subtitle":"Liên Dòng Nữ - TGP Huế","year":"2026-2027","readOnly":false,"subjects":[{"id":"tp","name":"Thư Phaolô","shortName":"Thư Phaolô","prof":"Lm. Gioan Baotixita Nguyễn Văn Hào","maxScore":20,"years":["II","I"]},{"id":"btcb","name":"Bí Tích Chuyên Biệt","shortName":"BT Chuyên Biệt","prof":"Lm. Phêrô Lưu Văn Tâm","maxScore":20,"years":["II"]},{"id":"btdc","name":"Bí Tích Đại Cương","shortName":"BT Đại Cương","prof":"Lm. Phêrô Lưu Văn Tâm","maxScore":20,"years":["I"]}],"dongs":{"CĐMVN":{"label":"CĐMVN","color":"#2563EB","bg":"rgba(37,99,235,0.12)"},"MTGH":{"label":"MTGH","color":"#B45309","bg":"rgba(180,83,9,0.12)"},"CĐMĐV":{"label":"CĐMĐV","color":"#059669","bg":"rgba(5,150,105,0.12)"},"TSBAV":{"label":"TSBAV","color":"#7C3AED","bg":"rgba(124,58,237,0.12)"},"NTTSTG":{"label":"NTTSTG","sub":"Nữ Tỳ TSTG","color":"#DB2777","bg":"rgba(219,39,119,0.12)"}},"students":[{"id":1,"name":"Maria Nguyễn Thị Ngọc Anh","dong":"MTGH","nam":"II","stt":{"tp":1,"btcb":1},"scores":{"tp":null,"btcb":null}},{"id":2,"name":"Maria Y Bông","dong":"CĐMVN","nam":"II","stt":{"tp":2,"btcb":2},"scores":{"tp":null,"btcb":null}},{"id":3,"name":"Têrêxa Nguyễn Thị Dương","dong":"TSBAV","nam":"II","stt":{"tp":3,"btcb":3},"scores":{"tp":null,"btcb":null}},{"id":4,"name":"Maria Nguyễn Thị Hải Giăng","dong":"CĐMĐV","nam":"II","stt":{"tp":4,"btcb":4},"scores":{"tp":null,"btcb":null}},{"id":5,"name":"Maria Trần Thị Hồng Hạnh","dong":"CĐMVN","nam":"II","stt":{"tp":5,"btcb":5},"scores":{"tp":null,"btcb":null}},{"id":6,"name":"Anna Nguyễn Thị Thu Hằng","dong":"CĐMVN","nam":"II","stt":{"tp":6,"btcb":6},"scores":{"tp":null,"btcb":null}},{"id":7,"name":"Catarina Nguyễn Thị Thu Hằng","dong":"MTGH","nam":"II","stt":{"tp":7,"btcb":7},"scores":{"tp":null,"btcb":null}},{"id":8,"name":"Maria Nguyễn Thị Mỹ Hoa","dong":"CĐMĐV","nam":"II","stt":{"tp":8,"btcb":8},"scores":{"tp":null,"btcb":null}},{"id":9,"name":"Têrêxa Ngô Thị Lan","dong":"TSBAV","nam":"II","stt":{"tp":9,"btcb":9},"scores":{"tp":null,"btcb":null}},{"id":10,"name":"Anna Nguyễn Thị Lài","dong":"CĐMVN","nam":"II","stt":{"tp":10,"btcb":10},"scores":{"tp":null,"btcb":null}},{"id":11,"name":"Matta Đặng Thị Ly","dong":"MTGH","nam":"II","stt":{"tp":11,"btcb":11},"scores":{"tp":null,"btcb":null}},{"id":12,"name":"Matta Lê Thị Thanh Nhạn","dong":"MTGH","nam":"II","stt":{"tp":12,"btcb":12},"scores":{"tp":null,"btcb":null}},{"id":13,"name":"Maria Hoàng Thị Phúc","dong":"MTGH","nam":"II","stt":{"tp":13,"btcb":13},"scores":{"tp":null,"btcb":null}},{"id":14,"name":"Maria Nguyễn Hoàng Hải Phụng","dong":"NTTSTG","nam":"II","stt":{"tp":14,"btcb":14},"scores":{"tp":null,"btcb":null}},{"id":15,"name":"Maria Nguyễn Đình Phương Thảo","dong":"NTTSTG","nam":"II","stt":{"tp":15,"btcb":16},"scores":{"tp":null,"btcb":null}},{"id":16,"name":"Maria Y Thao","dong":"CĐMVN","nam":"II","stt":{"tp":16,"btcb":15},"scores":{"tp":null,"btcb":null}},{"id":17,"name":"Maria Phạm Thị Thơ","dong":"CĐMVN","nam":"II","stt":{"tp":17,"btcb":17},"scores":{"tp":null,"btcb":null}},{"id":18,"name":"Maria Nguyễn Thị Trang","dong":"MTGH","nam":"II","stt":{"tp":18,"btcb":18},"scores":{"tp":null,"btcb":null}},{"id":19,"name":"Maria Ngô Thị Ngọc Trâm","dong":"CĐMVN","nam":"II","stt":{"tp":19,"btcb":19},"scores":{"tp":null,"btcb":null}},{"id":20,"name":"Maria Trần Thị Tươi","dong":"CĐMVN","nam":"II","stt":{"tp":20,"btcb":20},"scores":{"tp":null,"btcb":null}},{"id":21,"name":"Anna Nguyễn Thị Phương Uyên","dong":"MTGH","nam":"II","stt":{"tp":21,"btcb":21},"scores":{"tp":null,"btcb":null}},{"id":22,"name":"Anna Nguyễn Thị Xuyến","dong":"CĐMVN","nam":"II","stt":{"tp":22,"btcb":22},"scores":{"tp":null,"btcb":null}},{"id":23,"name":"Maria Lê Thị Lan Anh","dong":"CĐMVN","nam":"I","stt":{"tp":23,"btdc":1},"scores":{"tp":null,"btdc":null}},{"id":24,"name":"Anê Hồ Thị Chuân","dong":"MTGH","nam":"I","stt":{"tp":24,"btdc":2},"scores":{"tp":null,"btdc":null}},{"id":25,"name":"Anna Nguyễn Thị Hà","dong":"CĐMVN","nam":"I","stt":{"tp":25,"btdc":3},"scores":{"tp":null,"btdc":null}},{"id":26,"name":"Têrêxa Phạm Thị Thanh Hải","dong":"CĐMĐV","nam":"I","stt":{"tp":26,"btdc":4},"scores":{"tp":null,"btdc":null}},{"id":27,"name":"Têrêxa Bùi Thị Hạnh","dong":"CĐMVN","nam":"I","stt":{"tp":27,"btdc":5},"scores":{"tp":null,"btdc":null}},{"id":28,"name":"Maria Lê Thị Thu Hằng","dong":"TSBAV","nam":"I","stt":{"tp":28,"btdc":6},"scores":{"tp":null,"btdc":null}},{"id":29,"name":"Lucia Trương Thị Hiệp","dong":"CĐMVN","nam":"I","stt":{"tp":29,"btdc":7},"scores":{"tp":null,"btdc":null}},{"id":30,"name":"Maria Nguyễn Thị Hòa","dong":"MTGH","nam":"I","stt":{"tp":30,"btdc":8},"scores":{"tp":null,"btdc":null}},{"id":31,"name":"M.Matta Trần Thị Huy","dong":"CĐMVN","nam":"I","stt":{"tp":31,"btdc":9},"scores":{"tp":null,"btdc":null}},{"id":32,"name":"M.Madalena Puih H’Hyư","dong":"CĐMVN","nam":"I","stt":{"tp":32,"btdc":10},"scores":{"tp":null,"btdc":null}},{"id":33,"name":"Anna Nguyễn Thị Lan","dong":"TSBAV","nam":"I","stt":{"tp":33,"btdc":11},"scores":{"tp":null,"btdc":null}},{"id":34,"name":"Matta Nguyễn Thị Quỳnh Nhi","dong":"CĐMVN","nam":"I","stt":{"tp":34,"btdc":12},"scores":{"tp":null,"btdc":null}},{"id":35,"name":"Têrêxa Nguyễn Thị Đỗ Quyên","dong":"CĐMVN","nam":"I","stt":{"tp":35,"btdc":13},"scores":{"tp":null,"btdc":null}},{"id":36,"name":"Maria Y Sen","dong":"CĐMVN","nam":"I","stt":{"tp":36,"btdc":14},"scores":{"tp":null,"btdc":null}},{"id":37,"name":"Têrêxa Phan Thị Hiền Sương","dong":"CĐMVN","nam":"I","stt":{"tp":37,"btdc":15},"scores":{"tp":null,"btdc":null}},{"id":38,"name":"M. Têrêxa H’Thanh","dong":"CĐMVN","nam":"I","stt":{"tp":38,"btdc":16},"scores":{"tp":null,"btdc":null}},{"id":39,"name":"Têrêxa Dương Thị Thảo","dong":"CĐMĐV","nam":"I","stt":{"tp":39,"btdc":17},"scores":{"tp":null,"btdc":null}},{"id":40,"name":"Maria Trần Thị Thanh Thảo","dong":"CĐMVN","nam":"I","stt":{"tp":40,"btdc":18},"scores":{"tp":null,"btdc":null}},{"id":41,"name":"Matta Hà Thị Thắm","dong":"CĐMĐV","nam":"I","stt":{"tp":41,"btdc":19},"scores":{"tp":null,"btdc":null}},{"id":42,"name":"Maria Nguyễn Thị Thu","dong":"CĐMVN","nam":"I","stt":{"tp":42,"btdc":20},"scores":{"tp":null,"btdc":null}},{"id":43,"name":"Maria Nguyễn Thị Thương","dong":"MTGH","nam":"I","stt":{"tp":43,"btdc":21},"scores":{"tp":null,"btdc":null}},{"id":44,"name":"Maria Lê Thị Mỹ Trâm","dong":"MTGH","nam":"I","stt":{"tp":44,"btdc":22},"scores":{"tp":null,"btdc":null}},{"id":45,"name":"M.Matta Nguyễn Thị Ý","dong":"CĐMVN","nam":"I","stt":{"tp":45,"btdc":23},"scores":{"tp":null,"btdc":null}},{"id":46,"name":"Maria Phùng Thị Yến","dong":"CĐMVN","nam":"I","stt":{"tp":46,"btdc":24},"scores":{"tp":null,"btdc":null}},{"id":47,"name":"Maria Hồ Thị Tường Vy","dong":"MTGH","nam":"I","stt":{"tp":47,"btdc":25},"scores":{"tp":null,"btdc":null}}]}</script>
+<script>
+const STORAGE_KEY = 'hvth_teresa_avila_scores_2026_2027_v1';
+const THEME_KEY = 'hvth_theme_v1';
+
+let DATA = JSON.parse(document.getElementById('embedded-data').textContent);
+let state = {
+  tab: 'lookup',
+  hasSearched: false,
+  activeSubject: 'tp',
+  adminSubject: 'tp',
+  adminSearch: '',
+  openStudentId: null
+};
+
+function loadLocalScores() {
+  if (DATA.readOnly) return;
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return;
+    const saved = JSON.parse(raw);
+    DATA.students.forEach(st => {
+      if (saved[st.id]) {
+        Object.keys(st.scores).forEach(subId => {
+          if (saved[st.id][subId] !== undefined) st.scores[subId] = saved[st.id][subId];
+        });
+      }
+    });
+  } catch (e) {}
+}
+
+function saveLocalScores() {
+  if (DATA.readOnly) return;
+  const payload = {};
+  DATA.students.forEach(st => { payload[st.id] = st.scores; });
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(payload)); } catch (e) {}
+}
+
+function normVN(str) {
+  return (str || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd')
+    .replace(/terexa/g, 'teresa')
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function parseScore(val) {
+  if (val === null || val === undefined || val === '') return null;
+  const n = parseFloat(String(val).replace(',', '.'));
+  return isNaN(n) ? null : Math.round(n * 100) / 100;
+}
+
+function formatScore(val) {
+  const n = parseScore(val);
+  if (n === null) return 'Chưa có';
+  return Number.isInteger(n) ? n.toFixed(1) : String(n);
+}
+
+function formatScoreShort(val) {
+  const n = parseScore(val);
+  if (n === null) return '—';
+  return Number.isInteger(n) ? n.toFixed(1) : String(n);
+}
+
+function getStudentSubjects(st) {
+  return DATA.subjects.filter(sub => sub.id in st.scores);
+}
+
+function getStudentGPA(st) {
+  const vals = Object.values(st.scores).map(parseScore).filter(v => v !== null);
+  if (!vals.length) return null;
+  return Math.round((vals.reduce((a, b) => a + b, 0) / vals.length) * 100) / 100;
+}
+
+function scoreClass(val, prefix = 'sc') {
+  const n = parseScore(val);
+  if (n === null) return prefix + '-none';
+  if (n >= 16) return prefix + '-exc';
+  if (n >= 13) return prefix + '-good';
+  if (n >= 10) return prefix + '-avg';
+  return prefix + '-low';
+}
+
+function classifyScore(val) {
+  const n = parseScore(val);
+  if (n === null) return 'Chưa có điểm';
+  if (n >= 18) return 'Xuất sắc';
+  if (n >= 16) return 'Giỏi';
+  if (n >= 14) return 'Khá';
+  if (n >= 10) return 'Trung bình';
+  return 'Chưa đạt';
+}
+
+function getInitials(name) {
+  const parts = name.trim().split(/\s+/);
+  if (parts.length >= 2) return (parts[parts.length - 2][0] + parts[parts.length - 1][0]).toUpperCase();
+  return name.slice(0, 2).toUpperCase();
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(window._toastTimer);
+  window._toastTimer = setTimeout(() => t.classList.remove('show'), 2400);
+}
+
+function updateProgressBadge() {
+  let total = 0, filled = 0;
+  DATA.students.forEach(st => {
+    Object.values(st.scores).forEach(v => {
+      total++;
+      if (parseScore(v) !== null) filled++;
+    });
+  });
+  const pct = total ? Math.round((filled / total) * 100) : 0;
+  document.getElementById('progressTag').textContent = `${DATA.students.length} HV • ${pct}% điểm`;
+  const notice = document.getElementById('emptyScoreNotice');
+  if (filled === 0 && !DATA.readOnly) notice.classList.remove('hidden');
+  else notice.classList.add('hidden');
+}
+
+// FILTER LOGIC FOR APP LOOKUP FORM
+function getLookupMatches() {
+  const nameRaw = document.getElementById('fName').value.trim();
+  const dongVal = document.getElementById('fDong').value;
+  const namVal = document.getElementById('fNam').value;
+  const monVal = document.getElementById('fMon').value;
+
+  const qTokens = normVN(nameRaw).split(' ').filter(Boolean);
+
+  return DATA.students.filter(st => {
+    if (dongVal !== 'ALL' && st.dong !== dongVal) return false;
+    if (namVal !== 'ALL' && st.nam !== namVal) return false;
+    if (monVal !== 'ALL' && !(monVal in st.scores)) return false;
+    if (qTokens.length) {
+      const hay = normVN(`${st.name} ${st.id}`);
+      if (!qTokens.every(t => hay.includes(t))) return false;
+    }
+    return true;
+  });
+}
+
+// AUTOCOMPLETE FOR NAME INPUT
+function renderAutocomplete() {
+  const nameRaw = document.getElementById('fName').value.trim();
+  const acList = document.getElementById('acList');
+  if (!nameRaw) {
+    acList.classList.remove('open');
+    return;
+  }
+  const matches = getLookupMatches().slice(0, 8);
+  if (!matches.length) {
+    acList.classList.remove('open');
+    return;
+  }
+  acList.innerHTML = matches.map(st => `
+    <div class="ac-item" onmousedown="pickAutocomplete(${st.id})" onclick="pickAutocomplete(${st.id})">
+      <span class="ac-name">${escapeHtml(st.name)}</span>
+      <span class="ac-meta">${st.dong} • Năm ${st.nam}</span>
+    </div>
+  `).join('');
+  acList.classList.add('open');
+}
+
+function pickAutocomplete(id) {
+  const st = DATA.students.find(s => s.id === id);
+  if (!st) return;
+  document.getElementById('fName').value = st.name;
+  document.getElementById('fNameClear').classList.add('show');
+  document.getElementById('fDong').value = st.dong;
+  document.getElementById('fNam').value = st.nam;
+  const monEl = document.getElementById('fMon');
+  if (monEl.value !== 'ALL' && !(monEl.value in st.scores)) {
+    monEl.value = 'ALL';
+  }
+  document.getElementById('acList').classList.remove('open');
+  performLookup(true);
+}
+
+function resetLookupForm() {
+  document.getElementById('fName').value = '';
+  document.getElementById('fNameClear').classList.remove('show');
+  document.getElementById('fDong').value = 'ALL';
+  document.getElementById('fNam').value = 'ALL';
+  document.getElementById('fMon').value = 'ALL';
+  document.getElementById('acList').classList.remove('open');
+  state.hasSearched = false;
+  renderInitialPrompt();
+}
+
+function renderInitialPrompt() {
+  document.getElementById('lookupResult').innerHTML = `
+    <div class="empty-box">
+      <div style="font-size:34px;margin-bottom:8px;">✨</div>
+      <div style="font-size:14.5px;font-weight:700;color:var(--text);">Sẵn sàng tra cứu điểm</div>
+      <div style="font-size:12.5px;margin-top:5px;line-height:1.5;">
+        Nhập <b>Tên học viên</b> hoặc chọn <b>Hội Dòng, Năm, Môn học</b> ở trên rồi bấm <b>Tra điểm ngay</b>.
+      </div>
+    </div>
+  `;
+}
+
+// RENDER LOOKUP RESULTS
+function performLookup(scrollToResult = false) {
+  document.getElementById('acList').classList.remove('open');
+  state.hasSearched = true;
+  const monVal = document.getElementById('fMon').value;
+  const matches = getLookupMatches();
+  const wrap = document.getElementById('lookupResult');
+
+  if (!matches.length) {
+    wrap.innerHTML = `
+      <div class="empty-box">
+        <div style="font-size:34px;margin-bottom:8px;">🔎</div>
+        <div style="font-size:14.5px;font-weight:700;color:var(--text);">Không tìm thấy kết quả phù hợp</div>
+        <div style="font-size:12.5px;margin-top:5px;">
+          Kiểm tra lại tên hoặc lưu ý: <b>Bí Tích Chuyên Biệt</b> chỉ dành cho <b>Năm II</b>, <b>Bí Tích Đại Cương</b> chỉ dành cho <b>Năm I</b>.
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+  // SINGLE STUDENT MATCH -> SHOW FEATURED PHIẾU ĐIỂM!
+  if (matches.length === 1) {
+    const st = matches[0];
+    const dMeta = DATA.dongs[st.dong] || { label: st.dong, color: '#475569', bg: 'rgba(71,85,105,0.12)' };
+    const subs = monVal === 'ALL'
+      ? getStudentSubjects(st)
+      : DATA.subjects.filter(s => s.id === monVal && (s.id in st.scores));
+
+    const focusSub = monVal !== 'ALL' ? subs[0] : null;
+    const focusScore = focusSub ? parseScore(st.scores[focusSub.id]) : getStudentGPA(st);
+    const focusScore10 = focusScore !== null ? (focusScore / 2).toFixed(2) : '—';
+
+    wrap.innerHTML = `
+      <div class="report-card">
+        <div class="report-header">
+          <div class="report-avatar">${getInitials(st.name)}</div>
+          <div style="flex:1;min-width:0;">
+            <div style="font-size:16.5px;font-weight:800;line-height:1.25;">${escapeHtml(st.name)}</div>
+            <div style="font-size:12px;color:rgba(255,255,255,0.82);margin-top:3px;">
+              Hội Dòng: <b>${st.dong}${dMeta.sub ? ' (' + dMeta.sub + ')' : ''}</b> • <b>Năm ${st.nam}</b> • STT #${st.id}
+            </div>
+          </div>
+        </div>
+        <div class="report-body">
+          <div class="big-score-box">
+            <div class="big-score-sub">${focusSub ? 'Điểm môn ' + focusSub.name : 'Điểm Trung Bình Chung'}</div>
+            <div class="big-score-num ${scoreClass(focusScore, 'txt')}">
+              ${formatScore(focusScore)}${focusScore !== null ? ' <span>/ 20</span>' : ''}
+            </div>
+            <div class="big-score-meta">
+              ${focusScore !== null ? `Quy đổi hệ 10: <b>${focusScore10}</b> • Xếp loại: <b>${classifyScore(focusScore)}</b>` : 'Giáo sư chưa cập nhật điểm'}
+            </div>
+          </div>
+
+          ${subs.map(sub => {
+            const sc = parseScore(st.scores[sub.id]);
+            const pct = sc !== null ? Math.min(100, (sc / sub.maxScore) * 100) : 0;
+            const stt = st.stt[sub.id] || st.id;
+            return `<div class="sub-result-item">
+              <div class="sub-result-top">
+                <div>
+                  <div style="font-size:14px;font-weight:800;">${sub.name}</div>
+                  <div style="font-size:11.5px;color:var(--text-3);margin-top:2px;">${sub.prof} • STT ${stt}</div>
+                </div>
+                ${!DATA.readOnly
+                  ? `<input type="text" inputmode="decimal" class="score-inp" style="width:74px;height:36px;" value="${st.scores[sub.id] ?? ''}" placeholder="/20" onchange="updateScore(${st.id}, '${sub.id}', this.value, this)">`
+                  : `<div class="sheet-score ${scoreClass(sc, 'sc')}">${formatScoreShort(sc)} / ${sub.maxScore}</div>`
+                }
+              </div>
+              <div class="prog-track" style="height:6px;margin-top:9px;">
+                <div class="prog-fill" style="width:${pct}%;background:${sc === null ? 'transparent' : sc >= 16 ? '#059669' : sc >= 13 ? '#2563EB' : sc >= 10 ? '#D97706' : '#DC2626'};"></div>
+              </div>
+            </div>`;
+          }).join('')}
+
+          <div style="margin-top:14px;display:flex;gap:8px;">
+            <button type="button" class="btn btn-primary btn-sm btn-full" onclick="copyReport(${st.id})">📋 Sao chép phiếu điểm (Zalo)</button>
+            ${monVal !== 'ALL' ? `<button type="button" class="btn btn-outline btn-sm" onclick="document.getElementById('fMon').value='ALL';performLookup();">Tất cả môn</button>` : ''}
+          </div>
+        </div>
+      </div>
+    `;
+  } else {
+    // MULTIPLE MATCHES -> SHOW CLEAN LIST OF MATCHING STUDENTS
+    const selSub = monVal !== 'ALL' ? DATA.subjects.find(s => s.id === monVal) : null;
+    wrap.innerHTML = `
+      <div class="res-header">
+        <span>Tìm thấy ${matches.length} học viên</span>
+        <span style="color:var(--text-3);font-weight:600;">Chạm để xem chi tiết</span>
+      </div>
+      ${matches.map(st => {
+        const dMeta = DATA.dongs[st.dong] || { color: '#475569', bg: 'rgba(71,85,105,0.12)' };
+        const subs = selSub ? [selSub] : getStudentSubjects(st);
+        const pillVal = selSub ? st.scores[selSub.id] : getStudentGPA(st);
+        const pillLbl = selSub ? selSub.shortName : 'TB /20';
+
+        return `<article class="st-card" onclick="openSheet(${st.id})">
+          <div class="st-top">
+            <div class="avatar" style="background:${dMeta.bg};color:${dMeta.color};">${getInitials(st.name)}</div>
+            <div class="st-info">
+              <div class="st-name">${escapeHtml(st.name)}</div>
+              <div class="st-meta">
+                <span class="badge" style="background:${dMeta.bg};color:${dMeta.color};">${st.dong}</span>
+                <span class="badge badge-nam">Năm ${st.nam}</span>
+                <span class="badge-stt">#${st.id}</span>
+              </div>
+            </div>
+            <div class="gpa-pill ${scoreClass(pillVal, 'sc')}">
+              ${formatScoreShort(pillVal)}
+              <small>${parseScore(pillVal) !== null ? pillLbl : 'Chưa có'}</small>
+            </div>
+          </div>
+          ${!selSub ? `<div class="st-scores">
+            ${subs.map(sub => `<div class="sub-mini">
+              <span class="sub-mini-name">${sub.shortName}</span>
+              <span class="sub-mini-val ${scoreClass(st.scores[sub.id], 'txt')}">${formatScoreShort(st.scores[sub.id])}</span>
+            </div>`).join('')}
+          </div>` : ''}
+        </article>`;
+      }).join('')}
+    `;
+  }
+
+  if (scrollToResult) {
+    setTimeout(() => {
+      wrap.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }, 50);
+  }
+}
+
+// TAB 2: BẢNG ĐIỂM THEO MÔN
+function renderSubjectsTab() {
+  document.getElementById('subjectTabs').innerHTML = DATA.subjects.map(sub =>
+    `<button class="seg-btn ${state.activeSubject === sub.id ? 'active' : ''}" onclick="selectSubject('${sub.id}')">${sub.shortName}</button>`
+  ).join('');
+
+  const sub = DATA.subjects.find(s => s.id === state.activeSubject);
+  const rows = DATA.students
+    .filter(st => sub.id in st.scores)
+    .sort((a, b) => (a.stt[sub.id] || a.id) - (b.stt[sub.id] || b.id));
+
+  const validScores = rows.map(r => parseScore(r.scores[sub.id])).filter(v => v !== null);
+  const avg = validScores.length ? (validScores.reduce((a, b) => a + b, 0) / validScores.length).toFixed(2) : '—';
+  const max = validScores.length ? Math.max(...validScores).toFixed(1) : '—';
+
+  document.getElementById('subjectContent').innerHTML = `
+    <div class="card">
+      <div style="font-size:16.5px;font-weight:800;">${sub.name}</div>
+      <div style="font-size:12.5px;color:var(--text-2);margin-top:4px;">🎓 Giáo sư: <b>${sub.prof}</b></div>
+      <div style="font-size:12.5px;color:var(--text-2);margin-top:2px;">📅 Đối tượng: <b>Năm ${sub.years.join(' & ')}</b> • Thang điểm: <b>/${sub.maxScore}</b></div>
+      <div class="sub-stats">
+        <div class="stat-mini"><b>${rows.length}</b><span>Học viên</span></div>
+        <div class="stat-mini"><b>${validScores.length}/${rows.length}</b><span>Đã chấm</span></div>
+        <div class="stat-mini"><b style="color:var(--primary)">${avg}</b><span>Điểm TB</span></div>
+        <div class="stat-mini"><b style="color:var(--success)">${max}</b><span>Cao nhất</span></div>
+      </div>
+    </div>
+    <div class="sheet-table">
+      ${rows.map(st => {
+        const sc = st.scores[sub.id];
+        const stt = st.stt[sub.id] || st.id;
+        return `<div class="sheet-row" onclick="openSheet(${st.id})">
+          <div class="sheet-stt">${stt}</div>
+          <div>
+            <div class="sheet-name">${escapeHtml(st.name)}</div>
+            <div class="sheet-sub">${st.dong} • Năm ${st.nam}</div>
+          </div>
+          <div class="sheet-score ${scoreClass(sc, 'sc')}">${formatScoreShort(sc)}</div>
+        </div>`;
+      }).join('')}
+    </div>
+  `;
+}
+
+function selectSubject(id) { state.activeSubject = id; renderSubjectsTab(); }
+
+// TAB 3: THỐNG KÊ
+function renderStatsTab() {
+  let totalSlots = 0, filledSlots = 0;
+  const allScores = [];
+  DATA.students.forEach(st => {
+    Object.values(st.scores).forEach(v => {
+      totalSlots++;
+      const n = parseScore(v);
+      if (n !== null) { filledSlots++; allScores.push(n); }
+    });
+  });
+  const pct = totalSlots ? Math.round((filledSlots / totalSlots) * 100) : 0;
+
+  const subBars = DATA.subjects.map(sub => {
+    const vals = DATA.students.filter(s => sub.id in s.scores).map(s => parseScore(s.scores[sub.id])).filter(v => v !== null);
+    const avg = vals.length ? (vals.reduce((a, b) => a + b, 0) / vals.length) : 0;
+    const w = vals.length ? Math.min(100, (avg / 20) * 100) : 0;
+    return `<div class="bar-row">
+      <div class="bar-head"><span>${sub.name}</span><span>${vals.length ? avg.toFixed(2) + ' / 20' : 'Chưa có điểm'}</span></div>
+      <div class="prog-track"><div class="prog-fill" style="width:${w}%;background:linear-gradient(90deg,var(--primary),#38BDF8);"></div></div>
+    </div>`;
+  }).join('');
+
+  const buckets = [
+    { label: 'Xuất sắc (18 – 20)', count: allScores.filter(x => x >= 18).length, color: '#059669' },
+    { label: 'Giỏi (16 – 17.9)', count: allScores.filter(x => x >= 16 && x < 18).length, color: '#2563EB' },
+    { label: 'Khá (14 – 15.9)', count: allScores.filter(x => x >= 14 && x < 16).length, color: '#7C3AED' },
+    { label: 'Trung bình (10 – 13.9)', count: allScores.filter(x => x >= 10 && x < 14).length, color: '#D97706' },
+    { label: 'Chưa đạt (< 10)', count: allScores.filter(x => x < 10).length, color: '#DC2626' }
+  ];
+  const distHtml = buckets.map(b => {
+    const w = filledSlots ? Math.round((b.count / filledSlots) * 100) : 0;
+    return `<div class="bar-row">
+      <div class="bar-head"><span>${b.label}</span><span>${b.count} (${w}%)</span></div>
+      <div class="prog-track"><div class="prog-fill" style="width:${w}%;background:${b.color};"></div></div>
+    </div>`;
+  }).join('');
+
+  const dongCards = Object.keys(DATA.dongs).map(d => {
+    const sts = DATA.students.filter(s => s.dong === d);
+    const gpas = sts.map(getStudentGPA).filter(v => v !== null);
+    const avg = gpas.length ? (gpas.reduce((a, b) => a + b, 0) / gpas.length).toFixed(2) : '—';
+    const dm = DATA.dongs[d];
+    return `<div class="dong-card">
+      <div style="font-size:13.5px;font-weight:800;color:${dm.color}">${d} ${dm.sub ? `<span style="font-size:10.5px;font-weight:500;color:var(--text-3)">(${dm.sub})</span>` : ''}</div>
+      <div style="font-size:11.5px;color:var(--text-3);margin-top:2px;">${sts.length} học viên • TB: <b style="color:var(--text)">${avg}</b></div>
+    </div>`;
+  }).join('');
+
+  const ranked = DATA.students
+    .map(st => ({ st, gpa: getStudentGPA(st) }))
+    .filter(x => x.gpa !== null)
+    .sort((a, b) => b.gpa - a.gpa)
+    .slice(0, 5);
+  const medals = ['🥇', '🥈', '🥉', '4', '5'];
+  const topHtml = ranked.length ? `<div class="sheet-table">
+    ${ranked.map((r, i) => `<div class="sheet-row" onclick="openSheet(${r.st.id})">
+      <div class="sheet-stt" style="font-size:${i < 3 ? '17px' : '12.5px'}">${medals[i]}</div>
+      <div>
+        <div class="sheet-name">${escapeHtml(r.st.name)}</div>
+        <div class="sheet-sub">${r.st.dong} • Năm ${r.st.nam}</div>
+      </div>
+      <div class="sheet-score ${scoreClass(r.gpa, 'sc')}">${r.gpa.toFixed(2)}</div>
+    </div>`).join('')}
+  </div>` : `<div style="text-align:center;color:var(--text-3);font-size:13px;padding:10px 0;">Chưa có dữ liệu điểm để xếp hạng</div>`;
+
+  document.getElementById('statsContent').innerHTML = `
+    <div class="card">
+      <div class="card-title"><span>📈 Tiến độ nhập điểm</span><span style="color:var(--gold)">${filledSlots}/${totalSlots} (${pct}%)</span></div>
+      <div class="prog-track"><div class="prog-fill" style="width:${pct}%"></div></div>
+    </div>
+    <div class="card">
+      <div class="card-title"><span>📚 Điểm trung bình theo môn</span></div>
+      ${subBars}
+    </div>
+    <div class="card">
+      <div class="card-title"><span>🎯 Phân bố xếp loại</span></div>
+      ${distHtml}
+    </div>
+    <div class="card">
+      <div class="card-title"><span>🏛️ Thống kê theo Hội Dòng</span></div>
+      <div class="dong-grid">${dongCards}</div>
+    </div>
+    <div class="card">
+      <div class="card-title"><span>🏆 Top 5 Học viên tiêu biểu</span></div>
+      ${topHtml}
+    </div>
+  `;
+}
+
+// TAB 4: NHẬP ĐIỂM
+function renderAdminTab() {
+  if (DATA.readOnly) return;
+  document.getElementById('adminSubTabs').innerHTML = DATA.subjects.map(sub =>
+    `<button class="seg-btn ${state.adminSubject === sub.id ? 'active' : ''}" onclick="selectAdminSubject('${sub.id}')">${sub.shortName}</button>`
+  ).join('');
+
+  const sub = DATA.subjects.find(s => s.id === state.adminSubject);
+  const q = normVN(state.adminSearch);
+  const rows = DATA.students
+    .filter(st => sub.id in st.scores)
+    .filter(st => !q || normVN(st.name + ' ' + st.dong + ' ' + (st.stt[sub.id] || st.id)).includes(q))
+    .sort((a, b) => (a.stt[sub.id] || a.id) - (b.stt[sub.id] || b.id));
+
+  document.getElementById('adminEditTable').innerHTML = rows.map(st => {
+    const val = st.scores[sub.id] ?? '';
+    const stt = st.stt[sub.id] || st.id;
+    return `<div class="edit-row">
+      <div class="sheet-stt">${stt}</div>
+      <div style="min-width:0;">
+        <div class="sheet-name" style="font-size:13px;">${escapeHtml(st.name)}</div>
+        <div class="sheet-sub">${st.dong} • Năm ${st.nam}</div>
+      </div>
+      <input type="text" inputmode="decimal" class="score-inp" value="${val}" placeholder="/20"
+        onchange="updateScore(${st.id}, '${sub.id}', this.value, this)">
+    </div>`;
+  }).join('');
+}
+
+function selectAdminSubject(id) { state.adminSubject = id; renderAdminTab(); }
+
+function updateScore(studentId, subId, rawVal, inputEl) {
+  const st = DATA.students.find(s => s.id === studentId);
+  if (!st) return;
+  const trimmed = String(rawVal).trim().replace(',', '.');
+  if (trimmed === '') {
+    st.scores[subId] = null;
+  } else {
+    const num = parseFloat(trimmed);
+    if (isNaN(num) || num < 0 || num > 20) {
+      showToast('⚠️ Điểm hợp lệ từ 0 đến 20');
+      if (inputEl) inputEl.value = st.scores[subId] ?? '';
+      return;
+    }
+    st.scores[subId] = Math.round(num * 100) / 100;
+    if (inputEl) inputEl.value = st.scores[subId];
+  }
+  saveLocalScores();
+  updateProgressBadge();
+  showToast('✓ Đã lưu điểm cho ' + st.name);
+  if (state.openStudentId === studentId) openSheet(studentId);
+  if (state.tab === 'lookup' && state.hasSearched) performLookup(false);
+}
+
+// BOTTOM SHEET DETAIL
+function openSheet(id) {
+  const st = DATA.students.find(s => s.id === id);
+  if (!st) return;
+  state.openStudentId = id;
+  const dMeta = DATA.dongs[st.dong] || { color: '#475569', bg: 'rgba(71,85,105,0.12)' };
+  const gpa = getStudentGPA(st);
+  const gpa10 = gpa !== null ? (gpa / 2).toFixed(2) : '—';
+  const subs = getStudentSubjects(st);
+
+  document.getElementById('sheetBody').innerHTML = `
+    <div style="display:flex;align-items:center;gap:12px;">
+      <div class="avatar" style="width:52px;height:52px;border-radius:16px;font-size:17px;background:${dMeta.bg};color:${dMeta.color};">${getInitials(st.name)}</div>
+      <div style="flex:1;min-width:0;">
+        <div style="font-size:16.5px;font-weight:800;line-height:1.25;">${escapeHtml(st.name)}</div>
+        <div class="st-meta" style="margin-top:4px;">
+          <span class="badge" style="background:${dMeta.bg};color:${dMeta.color};">${st.dong}${dMeta.sub ? ' • ' + dMeta.sub : ''}</span>
+          <span class="badge badge-nam">Năm ${st.nam}</span>
+          <span class="badge-stt">#${st.id}</span>
+        </div>
+      </div>
+      <button onclick="closeSheet()" style="width:34px;height:34px;border-radius:50%;border:none;background:var(--surface-2);color:var(--text-2);font-size:19px;cursor:pointer;">×</button>
+    </div>
+
+    <div class="big-score-box" style="margin-top:14px;">
+      <div class="big-score-sub">Điểm Trung Bình Chung</div>
+      <div class="big-score-num ${scoreClass(gpa, 'txt')}">${formatScore(gpa)}${gpa !== null ? ' <span>/ 20</span>' : ''}</div>
+      <div class="big-score-meta">${gpa !== null ? `Quy đổi hệ 10: <b>${gpa10}</b> • <b>${classifyScore(gpa)}</b>` : 'Chưa có điểm'}</div>
+    </div>
+
+    ${subs.map(sub => {
+      const sc = parseScore(st.scores[sub.id]);
+      const pct = sc !== null ? Math.min(100, (sc / sub.maxScore) * 100) : 0;
+      const stt = st.stt[sub.id] || st.id;
+      return `<div class="sub-result-item">
+        <div class="sub-result-top">
+          <div>
+            <div style="font-size:14px;font-weight:800;">${sub.name}</div>
+            <div style="font-size:11.5px;color:var(--text-3);margin-top:2px;">${sub.prof} • STT ${stt}</div>
+          </div>
+          ${!DATA.readOnly
+            ? `<input type="text" inputmode="decimal" class="score-inp" style="width:72px;height:36px;" value="${st.scores[sub.id] ?? ''}" placeholder="/20" onchange="updateScore(${st.id}, '${sub.id}', this.value, this)">`
+            : `<div class="sheet-score ${scoreClass(sc, 'sc')}">${formatScoreShort(sc)} / ${sub.maxScore}</div>`
+          }
+        </div>
+        <div class="prog-track" style="height:6px;margin-top:9px;">
+          <div class="prog-fill" style="width:${pct}%;background:${sc === null ? 'transparent' : sc >= 16 ? '#059669' : sc >= 13 ? '#2563EB' : sc >= 10 ? '#D97706' : '#DC2626'};"></div>
+        </div>
+      </div>`;
+    }).join('')}
+
+    <div style="margin-top:14px;">
+      <button class="btn btn-primary btn-sm btn-full" onclick="copyReport(${st.id})">📋 Sao chép phiếu điểm (Zalo)</button>
+    </div>
+  `;
+
+  document.getElementById('sheetBackdrop').classList.add('open');
+  document.getElementById('studentSheet').classList.add('open');
+}
+
+function closeSheet() {
+  state.openStudentId = null;
+  document.getElementById('sheetBackdrop').classList.remove('open');
+  document.getElementById('studentSheet').classList.remove('open');
+  if (state.tab === 'lookup' && state.hasSearched) performLookup(false);
+  if (state.tab === 'subjects') renderSubjectsTab();
+  if (state.tab === 'stats') renderStatsTab();
+  if (state.tab === 'admin') renderAdminTab();
+}
+
+function copyReport(id) {
+  const st = DATA.students.find(s => s.id === id);
+  if (!st) return;
+  const gpa = getStudentGPA(st);
+  const lines = [
+    `🎓 PHIẾU ĐIỂM - ${DATA.institute.toUpperCase()}`,
+    `Niên khóa: ${DATA.year}`,
+    `Học viên: ${st.name}`,
+    `Hội dòng: ${st.dong} | Năm ${st.nam}`,
+    `-------------------------`
+  ];
+  getStudentSubjects(st).forEach(sub => {
+    lines.push(`• ${sub.name}: ${formatScore(st.scores[sub.id])}${parseScore(st.scores[sub.id]) !== null ? ' / ' + sub.maxScore : ''}`);
+  });
+  lines.push(`-------------------------`);
+  lines.push(`⭐ Điểm TB: ${formatScore(gpa)}${gpa !== null ? ' / 20 (' + classifyScore(gpa) + ')' : ''}`);
+  const txt = lines.join('\n');
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(() => showToast('✓ Đã sao chép phiếu điểm!'));
+  } else {
+    const ta = document.createElement('textarea');
+    ta.value = txt; document.body.appendChild(ta); ta.select();
+    document.execCommand('copy'); document.body.removeChild(ta);
+    showToast('✓ Đã sao chép phiếu điểm!');
+  }
+}
+
+function switchTab(tab) {
+  if (tab === 'admin' && DATA.readOnly) return;
+  state.tab = tab;
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  document.getElementById('view-' + tab).classList.add('active');
+  document.querySelectorAll('.nav-item').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+
+  if (tab === 'subjects') renderSubjectsTab();
+  if (tab === 'stats') renderStatsTab();
+  if (tab === 'admin') renderAdminTab();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// PURE-JS DOCX READER
+async function extractDocxXml(arrayBuffer) {
+  const view = new DataView(arrayBuffer);
+  const bytes = new Uint8Array(arrayBuffer);
+  let eocd = -1;
+  for (let i = bytes.length - 22; i >= Math.max(0, bytes.length - 65557); i--) {
+    if (view.getUint32(i, true) === 0x06054b50) { eocd = i; break; }
+  }
+  if (eocd === -1) throw new Error('Không phải file .docx hợp lệ');
+
+  const cdOffset = view.getUint32(eocd + 16, true);
+  const cdCount = view.getUint16(eocd + 10, true);
+  const dec = new TextDecoder();
+  let pos = cdOffset;
+
+  for (let i = 0; i < cdCount; i++) {
+    if (view.getUint32(pos, true) !== 0x02014b50) break;
+    const compMethod = view.getUint16(pos + 10, true);
+    const compSize = view.getUint32(pos + 20, true);
+    const nameLen = view.getUint16(pos + 28, true);
+    const extraLen = view.getUint16(pos + 30, true);
+    const commentLen = view.getUint16(pos + 32, true);
+    const localOffset = view.getUint32(pos + 42, true);
+    const name = dec.decode(bytes.subarray(pos + 46, pos + 46 + nameLen));
+    pos += 46 + nameLen + extraLen + commentLen;
+
+    if (name === 'word/document.xml') {
+      const lNameLen = view.getUint16(localOffset + 26, true);
+      const lExtraLen = view.getUint16(localOffset + 28, true);
+      const dataStart = localOffset + 30 + lNameLen + lExtraLen;
+      const compData = bytes.subarray(dataStart, dataStart + compSize);
+      if (compMethod === 0) return dec.decode(compData);
+      if (compMethod === 8) {
+        const ds = new DecompressionStream('deflate-raw');
+        const writer = ds.writable.getWriter();
+        writer.write(compData);
+        writer.close();
+        const outBuf = await new Response(ds.readable).arrayBuffer();
+        return dec.decode(outBuf);
+      }
+      throw new Error('Phương thức nén không hỗ trợ');
+    }
+  }
+  throw new Error('Không tìm thấy word/document.xml');
+}
+
+function matchNameKey(name) {
+  return normVN(name)
+    .replace(/^m\s+anna\b/, 'anna')
+    .replace(/\ble thi thanh nhan\b/, 'le thi nhan');
+}
+
+async function handleDocxFiles(files) {
+  if (!files || !files.length) return;
+  let updatedCount = 0, matchedFiles = 0;
+  const studentByKey = {};
+  DATA.students.forEach(st => { studentByKey[matchNameKey(st.name)] = st; });
+
+  for (const file of files) {
+    try {
+      const buf = await file.arrayBuffer();
+      const xmlStr = await extractDocxXml(buf);
+      const doc = new DOMParser().parseFromString(xmlStr, 'application/xml');
+      const fullText = normVN(doc.documentElement.textContent || '');
+
+      let subId = null;
+      if (fullText.includes('thu phaolo')) subId = 'tp';
+      else if (fullText.includes('chuyen biet')) subId = 'btcb';
+      else if (fullText.includes('dai cuong')) subId = 'btdc';
+      if (!subId) continue;
+      matchedFiles++;
+
+      const rows = doc.getElementsByTagNameNS('*', 'tr');
+      for (const tr of rows) {
+        const cells = tr.getElementsByTagNameNS('*', 'tc');
+        if (cells.length < 5) continue;
+        const nameTxt = (cells[1].textContent || '').trim();
+        const scoreTxt = (cells[4].textContent || '').trim();
+        const st = studentByKey[matchNameKey(nameTxt)];
+        if (st && (subId in st.scores)) {
+          const parsed = parseScore(scoreTxt);
+          if (parsed !== null && parsed >= 0 && parsed <= 20) {
+            st.scores[subId] = parsed;
+            updatedCount++;
+          }
+        }
+      }
+    } catch (err) {
+      showToast('❌ Lỗi đọc file ' + file.name);
+    }
+  }
+
+  saveLocalScores();
+  updateProgressBadge();
+  renderAdminTab();
+  if (state.hasSearched) performLookup(false);
+  if (updatedCount > 0) showToast(`✓ Đã nạp ${updatedCount} đầu điểm từ ${matchedFiles} file Word!`);
+  else showToast(`Đã đọc ${matchedFiles} file Word nhưng chưa thấy số điểm.`);
+}
+
+// EXPORT STANDALONE HTML
+function exportStandaloneHtml(readOnlyMode) {
+  const exportData = JSON.parse(JSON.stringify(DATA));
+  exportData.readOnly = !!readOnlyMode;
+  const cloneDoc = document.documentElement.cloneNode(true);
+  cloneDoc.querySelector('#embedded-data').textContent = JSON.stringify(exportData);
+  cloneDoc.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  cloneDoc.querySelector('#view-lookup')?.classList.add('active');
+  cloneDoc.querySelectorAll('.nav-item').forEach(b => b.classList.toggle('active', b.dataset.tab === 'lookup'));
+  cloneDoc.querySelector('#sheetBackdrop')?.classList.remove('open');
+  cloneDoc.querySelector('#studentSheet')?.classList.remove('open');
+  cloneDoc.querySelector('#toast')?.classList.remove('show');
+  ['#lookupResult', '#subjectContent', '#statsContent', '#adminEditTable', '#sheetBody'].forEach(sel => {
+    const el = cloneDoc.querySelector(sel);
+    if (el) el.innerHTML = '';
+  });
+  const htmlStr = '<!DOCTYPE html>\n' + cloneDoc.outerHTML;
+  const blob = new Blob([htmlStr], { type: 'text/html;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = readOnlyMode ? 'tra-diem-hoc-vien.html' : 'tra-diem-quan-ly.html';
+  a.click();
+  URL.revokeObjectURL(a.href);
+  showToast(readOnlyMode ? '✓ Đã xuất file HTML gửi học viên!' : '✓ Đã xuất file HTML quản lý!');
+}
+
+function exportCSV() {
+  const header = ['STT', 'Tên Thánh - Họ Tên', 'Hội Dòng', 'Năm', 'Thư Phaolô', 'BT Chuyên Biệt', 'BT Đại Cương', 'Điểm TB (/20)'];
+  const rows = DATA.students.map(st => [
+    st.id, `"${st.name}"`, st.dong, st.nam,
+    st.scores.tp ?? '', st.scores.btcb ?? '', st.scores.btdc ?? '',
+    getStudentGPA(st) ?? ''
+  ].join(','));
+  const csv = '\uFEFF' + [header.join(','), ...rows].join('\n');
+  const blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'bang-diem-hvth-teresa-avila.csv';
+  a.click();
+  URL.revokeObjectURL(a.href);
+  showToast('✓ Đã xuất file CSV!');
+}
+
+function exportJSON() {
+  const blob = new Blob([JSON.stringify(DATA, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'backup-bang-diem-2026-2027.json';
+  a.click();
+  URL.revokeObjectURL(a.href);
+  showToast('✓ Đã sao lưu JSON!');
+}
+
+function resetAllScores() {
+  if (!confirm('Xóa toàn bộ điểm đã nhập tạm trên máy này?')) return;
+  localStorage.removeItem(STORAGE_KEY);
+  DATA.students.forEach(st => { Object.keys(st.scores).forEach(k => st.scores[k] = null); });
+  updateProgressBadge();
+  renderAdminTab();
+  if (state.hasSearched) performLookup(false);
+  showToast('✓ Đã xóa dữ liệu điểm tạm');
+}
+
+function applyTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+  localStorage.setItem(THEME_KEY, theme);
+  document.getElementById('themeIcon').innerHTML = theme === 'dark'
+    ? '<circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>'
+    : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+}
+
+function init() {
+  loadLocalScores();
+
+  if (DATA.readOnly) {
+    document.getElementById('navAdmin').classList.add('hidden');
+    document.getElementById('bottomNav').style.gridTemplateColumns = 'repeat(3, 1fr)';
+  }
+
+  applyTheme(localStorage.getItem(THEME_KEY) || 'light');
+
+  document.getElementById('themeToggle').addEventListener('click', () => {
+    applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+  });
+
+  const fName = document.getElementById('fName');
+  const fNameClear = document.getElementById('fNameClear');
+
+  fName.addEventListener('input', () => {
+    fNameClear.classList.toggle('show', fName.value.length > 0);
+    renderAutocomplete();
+  });
+
+  fName.addEventListener('focus', () => {
+    if (fName.value.trim()) renderAutocomplete();
+  });
+
+  document.addEventListener('click', e => {
+    if (!e.target.closest('#fName') && !e.target.closest('#acList')) {
+      document.getElementById('acList').classList.remove('open');
+    }
+  });
+
+  fNameClear.addEventListener('click', () => {
+    fName.value = '';
+    fNameClear.classList.remove('show');
+    document.getElementById('acList').classList.remove('open');
+    if (state.hasSearched) performLookup(false);
+    fName.focus();
+  });
+
+  // Dropdowns auto-update results if user already searched or picks a specific filter
+  ['fDong', 'fNam', 'fMon'].forEach(id => {
+    document.getElementById(id).addEventListener('change', () => {
+      if (id === 'fNam') {
+        const nam = document.getElementById('fNam').value;
+        const mon = document.getElementById('fMon');
+        if (nam === 'I' && mon.value === 'btcb') mon.value = 'ALL';
+        if (nam === 'II' && mon.value === 'btdc') mon.value = 'ALL';
+      }
+      if (state.hasSearched || fName.value.trim()) performLookup(false);
+    });
+  });
+
+  document.getElementById('adminSearch').addEventListener('input', e => {
+    state.adminSearch = e.target.value;
+    renderAdminTab();
+  });
+
+  document.getElementById('docxFileInput').addEventListener('change', e => {
+    handleDocxFiles(e.target.files);
+    e.target.value = '';
+  });
+
+  document.getElementById('jsonImportInput').addEventListener('change', async e => {
+    const file = e.target.files[0];
+    if (!file) return;
+    try {
+      const parsed = JSON.parse(await file.text());
+      if (parsed && Array.isArray(parsed.students)) {
+        DATA = parsed;
+        saveLocalScores();
+        updateProgressBadge();
+        renderAdminTab();
+        if (state.hasSearched) performLookup(false);
+        showToast('✓ Đã khôi phục dữ liệu từ JSON!');
+      }
+    } catch (err) {
+      showToast('❌ File JSON không hợp lệ');
+    }
+    e.target.value = '';
+  });
+
+  updateProgressBadge();
+  renderInitialPrompt();
+}
+
+init();
+</script>
+</body>
+</html>
